@@ -1,1 +1,0 @@
-Technical information should go here.
